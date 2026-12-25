@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "defaultMode": "plan",
+    "allow": ["Bash(npm test *)", "Bash(python -m pytest *)", "Bash(git status)", "Bash(git diff *)"],
+    "deny": ["Read(./.env)", "Read(./.env.*)", "Read(./secrets/**)"]
+  },
+  "effortLevel": "high",
+  "model": "opus",
+  "statusLine": { "type": "command", "command": "python ~/.claude/statusline.py" },
+  "hooks": {
+    "PostToolUse": [
+      { "matcher": "Edit|Write", "hooks": [{ "type": "command", "command": "python ~/.claude/after_edit.py" }] }
+    ]
+  },
+  "sandbox": { "enabled": true },
+  "fallbackModel": ["sonnet"],
+  "outputStyle": "Concise",
+  "cleanupPeriodDays": 90,
+  "language": "english"
+}
