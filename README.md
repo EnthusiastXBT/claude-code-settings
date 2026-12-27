@@ -10,7 +10,7 @@ One file. Copy it once and Claude Code plans first, can't read your secrets and 
 2. Copy `settings.json`, `statusline.py` and `after_edit.py` into the folder `~/.claude/`
 3. Start Claude Code again. You need Python for the gauge and the auto check.
 
-Or let Claude do it: *"Read this repo: github.com/alpha404ai/claude-code-settings. Show me which lines are new for me. Add only the ones I say yes to."*
+Or let Claude do it: *"Read this repo: github.com/EnthusiastXBT/claude-code-settings. Show me which lines are new for me. Add only the ones I say yes to."*
 
 ## What each line does
 
@@ -37,4 +37,4 @@ Opus 5.6  ██████░░░░ 62%  $0.42  my-bot
 
 All keys: [official settings page](https://code.claude.com/docs/en/settings).
 
-Made with Claude Code by [@alpha404ai](https://x.com/alpha404ai).
+Made with Claude Code by [@EnthusiastXBT](https://x.com/EnthusiastXBT).
